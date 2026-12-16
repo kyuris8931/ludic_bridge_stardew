@@ -1,0 +1,10 @@
+{
+  "Name": "Ludic Bridge Stardew Valley",
+  "Author": "Kyuris",
+  "Version": "1.0.0",
+  "Description": "Two-way local HTTP bridge connecting real-life progress with Stardew Valley.",
+  "UniqueID": "Kyuris.LudicBridge",
+  "EntryDll": "LudicBridgeStardew.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "GitHub:kyuris8931/ludic_bridge_stardew" ]
+}

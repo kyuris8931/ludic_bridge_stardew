@@ -1,0 +1,22 @@
+## Visual Studio / .NET build artifacts
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build output & packages
+*.nupkg
+*.snupkg
+*.zip
+releases/
+
+## JetBrains Rider / VS Code
+.idea/
+.vscode/
+
+## OS files
+.DS_Store
+Thumbs.db
